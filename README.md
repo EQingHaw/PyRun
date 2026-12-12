@@ -23,4 +23,6 @@
 ## APK
 Build with Buildozer from a Linux/macOS environment. See `buildozer.spec`.
 
+
+
 Feel free to contribute. Any issues, contact me https://t.me/EQHdev. 
