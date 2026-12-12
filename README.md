@@ -24,5 +24,7 @@
 Build with Buildozer from a Linux/macOS environment. See `buildozer.spec`.
 
 
+____________________________________________________________________
+
 
 Feel free to contribute. Any issues, contact me https://t.me/EQHdev. 
